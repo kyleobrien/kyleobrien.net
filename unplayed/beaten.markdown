@@ -1,5 +1,7 @@
 Those that have fallen.
 
+- Castlevania: Harmony of Dissonance / 2026.10.31 ([NSW](https://en.wikipedia.org/wiki/Castlevania:_Harmony_of_Dissonance)) (Just okay. Not as good as CotM. Had to look up a progress blocker that needed a specific item equipped to open a door. 199.7% map completion. Bad, good, and true endings.)
+- Strife: Veteran Edition / 2026.10.09 ([NSW](https://nightdivestudios.com/strife-veteran-edition/)) (What a weird game. Uneven pacing and balancing. The choice that leads to either the good or best ending was arbitrary and was in no way connected to the content of those endings.)
 - Metroid Dread / 2026.08.21 ([NSW](https://metroid.nintendo.com/dread/)) (Really good. E.M.M.I. robot interactions were the worst part of the game, but not so bad they detracted from the experience. Boss battles were tight. 100% items, no guides.)
 - Mina the Hollower / 2026.07.23 ([NSW](https://www.yachtclubgames.com/games/mina-the-hollower/)) (Took around 8-10 hours, but really got into it after that. Such a well-crafted game with great ambience. 100%, no guides.)
 - Super Mario 64 / 2026.03.01 ([NSW](https://en.wikipedia.org/wiki/Super_Mario_64)) (I understand the love for this game, but that camera is so bad. 116 stars on my own, guides for the last 4.)
