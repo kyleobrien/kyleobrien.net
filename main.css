@@ -18,3 +18,15 @@ p {
 footer p {
     font-size: small;
 }
+
+.download {
+    font-size: 75%;
+}
+
+#headshot {
+    border-radius: 50%;
+    float: right;
+    height: 128px;
+    padding-left: 10px;
+    width: 128px;
+}
